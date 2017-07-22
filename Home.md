@@ -15,4 +15,3 @@
 * 雄风在线-提供优质高效的强肾养生与房室养生课程  http://www.ixfzx.com/
 * 微中医-中医师承|中医教育培训|中医微课|中医商城|中医社区  http://www.weizy.cn/
 * 安心管家血压套餐- 京东众筹  http://z.jd.com/project/details/7239.html
-* 英选 - 3万起，小程序、WEB网站、APP定制开发  https://www.yingxuan.io/
